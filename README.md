@@ -25,6 +25,7 @@ NeurIPS 2026 Workshop on Neuro-Symbolic Embodied Intelligence (NEmo), oral
 
 [![OpenReview](https://img.shields.io/badge/Paper-OpenReview-8c1b13)](https://openreview.net/forum?id=FBEAYXac4j)
 [![Project Page](https://img.shields.io/badge/Project-Page-2b7bb9)](https://kbian.org/Code2Act-website/)
+[![Models](https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Models-ffcc4d)](https://huggingface.co/Kaiwen107/Code2Act)
 ![Venue](https://img.shields.io/badge/NEmo%202026-Oral-6f42c1)
 [![MIMIC-MJX](https://img.shields.io/badge/built%20on-MIMIC--MJX-orange)](https://mimic-mjx.talmolab.org/)
 [![License: BSD-3-Clause](https://img.shields.io/badge/License-BSD--3--Clause-green.svg)](LICENSE)
@@ -170,6 +171,12 @@ MIMIC-MJX release on Hugging Face
 `data/rodent/`. The per-frame behavior labels used by MLB
 (`data/rodent/rodent_labels.csv`) come from
 [TopoMimic-annotation](https://github.com/KevinBian107/TopoMimic-annotation).
+
+**Pretrained models.** The controllers for the three vocabularies, both
+Stage-1 imitation checkpoints, the fitted vocabularies, and the autoregressive
+code priors are on Hugging Face
+([`Kaiwen107/Code2Act`](https://huggingface.co/Kaiwen107/Code2Act)). The model
+card maps each folder to the run directory it was trained in.
 
 ## Usage
 
